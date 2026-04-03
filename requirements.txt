@@ -1,0 +1,6 @@
+openai>=1.30.0
+tiktoken>=0.7.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+click>=8.1.0
+python-dotenv>=1.0.0
